@@ -93,14 +93,14 @@ export default function HeroComponent() {
     <>
       <div ref={containerRef} className="h-screen overflow-y-scroll snap-y snap-mandatory no-scrollbar">
         <div className="h-screen w-full flex items-center justify-center snap-start">
-          <h1 className="text-9xl text-center opacity-0" ref={helloRef}>Hello.</h1>
+          <h1 className="text-8xl lg:text-9xl text-center opacity-0" ref={helloRef}>Hello.</h1>
         </div>
-        <div className="h-screen w-full items-center flex flex-row snap-start" id="about-me">
-          <div className="flex-1 justify-center items-center">
+        <div className="min-h-screen md:h-screen w-full items-center flex flex-col md:flex-row snap-start" id="about-me">
+          <div className="flex flex-1 flex-col order-1 justify-center items-center">
             <p className="text-7xl text-center mb-2.5">I am Chirag.</p>
             <p className="text-2xl text-center px-10">
               A <strong className="font-mono-heading px-1">
-                  <span ref={mathRef} className="text-destructive">Mathematics</span>
+                  <span ref={mathRef} className="text-destructive">Mahematics</span>
                   {" "} 
                   and
                   {" "}
@@ -109,9 +109,9 @@ export default function HeroComponent() {
               <em>Indian Institute of Technology, Goa</em>
             </p>
           </div>
-          <div className="flex flex-1 items-center justify-center">
+          <div className="flex flex-1 order-2 items-center justify-center">
             <Image
-              src="/next.svg"
+              src="/who dis 2.png"
               alt="image of me standing"
               width="100"
               height="20"
@@ -119,19 +119,19 @@ export default function HeroComponent() {
           </div>
         </div>
         <div className="h-screen w-full flex flex-row snap-start">
-          <div className="flex-1">
-            
+          <div className="flex lg:flex-1">
+      
           </div>
-          <div className="flex flex-2 items-center justify-center">
+          <div className="flex lg:flex-2 items-center justify-center">
             <p className="text-2xl text-center p-5">
                 I'm interested in how things work—from mathematical abstractions to computational systems. <br/>
                 This portfolio documents that exploration.
             </p>
           </div>
         </div>
-        <div className="min-h-full snap-start">
+        <div className="min-h-full snap-start flex flex-col">
           <ProjectsComponent/>
-          <div ref={footerRef} className="fixed bottom-0 opacity-0 w-full">
+          <div ref={footerRef} className="mt-auto md:fixed md:bottom-0 opacity-0 w-full">
             <MyFooter/>
           </div>
         </div>

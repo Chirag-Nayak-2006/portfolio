@@ -27,7 +27,7 @@ export default function RootLayout({
       lang="en"
       className={`${merriWeather.variable} ${robotoMono.variable} ${merriWeather.className} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col ">{children}</body>
     </html>
   );
 }

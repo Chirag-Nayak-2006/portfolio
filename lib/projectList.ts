@@ -2,22 +2,35 @@ import Project from "@/components/types/project"
 
 const projects : Project[] = [
     {
-      "name": "Portfolio", 
-      "description": "", 
-      "content": "", 
-      "link": "", 
-      "technologies":[ "Next.js", "GSAP", "React", "tailwindcss", "HTML"]
+        "id": "portfolio",
+        "name": "Portfolio", 
+        "description": "", 
+        "content": "", 
+        "link": "", 
+        "technologies":[ 
+            "Next.js", 
+            "GSAP", 
+            "React", 
+            "tailwindcss", 
+            "HTML"
+        ]
     },
     {
-        "name": "Project2",
-        "description": "Yoo, this is the second project",
-        "content": "This project is about a lot of things, and I mean, a lot alot of things",
-        "technologies": [""]
+        "id": "linear-algebra-library",
+        "name": "Linear Algebra Library",
+        "description": "A Python library implementing core linear algebra structures and algorithms from scratch.",
+        "content": 
+        "Built a lightweight linear algebra library featuring immutable Vectors and Matrices, mutable internal matrix representations for computational algorithms, LinearMaps, Bases, matrix operations, PLU decomposition, determinants, inverses, RREF, and coordinate transformations. Implemented the underlying mathematical algorithms from scratch while applying object-oriented design, type hinting, validation, and modular internal abstractions to create a reusable library.",
+        "technologies": [
+            "Python", 
+            "Linear Algebra", 
+            "Object-Oriented Programming", 
+            "Algorithms", 
+            "pytest"
+        ],
+        "github": "https://github.com/Chirag-Nayak-2006/linear-algebra-library",
     },
-    {
-        "name": "Project3",
-        "technologies": [""]
-    },
+    
     
 ]
 
