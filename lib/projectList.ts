@@ -3,10 +3,10 @@ import Project from "@/components/types/project"
 const projects : Project[] = [
     {
         "id": "portfolio",
-        "name": "Portfolio", 
-        "description": "", 
-        "content": "", 
-        "link": "", 
+        "name": "Personal Portfolio", 
+        "description": "An interactive portfolio built around mathematics, computing, and experimentation with modern web technologies.", 
+        "content": "A personal portfolio website built with Next.js, React, Tailwind CSS, and GSAP. The site uses custom animated interfaces, responsive project cards, and interactive project modals to present my work without relying on static layouts. The project also serves as a space to explore WebGL and Three.js, with plans for a persistent particle system that can transition between waves, geometric forms, and text through user interaction and scrolling. The particle system will be implemented using custom shaders and GPU-based animation.", 
+        "github": "https://github.com/Chirag-Nayak-2006/portfolio", 
         "technologies":[ 
             "Next.js", 
             "GSAP", 
