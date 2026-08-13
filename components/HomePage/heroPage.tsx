@@ -11,6 +11,7 @@ import { useRef } from "react";
 
 import ProjectsComponent from "./projectsComponent";
 import MyFooter from "./footerComponent";
+import ThreeBackground from "./ThreeBackground/threeComponent";
 
 gsap.registerPlugin(ScrollTrigger);
 gsap.registerPlugin(ScrambleTextPlugin);
@@ -91,7 +92,8 @@ export default function HeroComponent() {
 
   return (
     <>
-      <div ref={containerRef} className="h-screen overflow-y-scroll snap-y snap-mandatory no-scrollbar">
+      
+      <div ref={containerRef} className="h-screen overflow-y-scroll snap-y snap-mandatory no-scrollbar relative z-10">
         <div className="h-screen w-full flex items-center justify-center snap-start">
           <h1 className="text-8xl lg:text-9xl text-center opacity-0" ref={helloRef}>Hello.</h1>
         </div>
@@ -110,20 +112,24 @@ export default function HeroComponent() {
             </p>
           </div>
           <div className="flex flex-1 order-2 items-center justify-center">
-            <Image
+            <div>
+            {/* <Image
               src="/who dis 2.png"
               alt="image of me standing"
               width="100"
               height="20"
-            />
+            /> */}
+            {/* <Image src="/profile.png" alt="me" width="250" height="250"/> */}
+            </div>
           </div>
         </div>
-        <div className="h-screen w-full flex flex-row snap-start">
-          <div className="flex lg:flex-1">
-      
+        <div className="h-screen w-full flex flex-col md:flex-row snap-start">
+          <div className="relative flex justify-center items-center h-3/5 w-full md:flex-1 md:h-full">
+            <ThreeBackground/>
           </div>
-          <div className="flex lg:flex-2 items-center justify-center">
-            <p className="text-2xl text-center p-5">
+          <div className="h-2/5 w-full flex md:h-full md:flex-2 items-center justify-center">
+                       
+            <p className="text-2xl text-center justify-center p-5">
                 I'm interested in how things work—from mathematical abstractions to computational systems. <br/>
                 This portfolio documents that exploration.
             </p>
